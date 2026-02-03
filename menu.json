@@ -1,0 +1,13 @@
+{
+  "restaurant_name": "Restaurante Kevy",
+  "products": [
+    { "nombre": "Hamburguesa Clásica", "precio": 95, "categoria": "Comidas" },
+    { "nombre": "Pizza Personal", "precio": 120, "categoria": "Comidas" },
+
+    { "nombre": "Refresco", "precio": 30, "categoria": "Bebidas" },
+    { "nombre": "Café", "precio": 25, "categoria": "Bebidas" },
+
+    { "nombre": "Pastel", "precio": 60, "categoria": "Postres" },
+    { "nombre": "Helado", "precio": 50, "categoria": "Postres" }
+  ]
+}
