@@ -36,4 +36,4 @@ El archivo ejecutable (.exe) fue generado con PyInstaller
 y se encuentra disponible en la sección **Releases** del repositorio.
 
 El ejecutable permite ejecutar la aplicación sin necesidad  
-de tener Python instalado.
+de tener python instalado
